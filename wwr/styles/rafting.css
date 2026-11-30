@@ -159,3 +159,18 @@ form {
     background-color: #eee;
     display: grid;
 }
+
+fieldset {
+    display: grid;
+    gap: .3rem;
+    margin: 1rem;
+    border: 1px solidrgb(0 0 0);
+    padding: 1rem;
+}
+
+legend {
+    padding: o.5rem;
+    color: brown;
+    font-size: 1.3rem;
+}
+
