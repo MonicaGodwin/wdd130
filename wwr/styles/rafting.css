@@ -1,8 +1,9 @@
 :root {
     --primary-color: #055a05;
-    --accent1-colour: #264553;
-    --accent2-colour: #e9c46a;
-    --body-font: Aria1, Helvetica, Sans-Serif;
+    --accent1-color: #264553;
+    --accent2-color: #e9c46a;
+    --body-font: Arial, Helvetica, sans-serif;
+    --heading-font: Georgia, serif;
 }
 
 * {
@@ -13,26 +14,43 @@
 
 body {
     font-family: var(--body-font);
-    color: var(--accent1-colour);
+    font-size: medium;
+    color: var(--accent1-color);
 }
 
-header, main, footer {
-    width: 840px;
+header,
+main,
+footer {
+    max-width: 840px;
     margin: 0 auto;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
 
-nav, p, section, article {
+header,
+h1 {
+    text-align: center;
+    padding: 1px;
+}
+
+nav,
+p,
+section,
+article {
     margin: 16px;
     padding: 8px;
 }
 
 .socialmedia a {
     text-decoration: none;
+}
+
+.hero {
+    position: relative;
 }
 
 .hero img {
@@ -48,19 +66,8 @@ nav, p, section, article {
     padding: 6px;
     text-align: center;
     opacity: 0.7;
-    background-color: var(--accent2-colour);
+    background-color: var(--accent2-color);
     color: #fff;
-}
-
-.hero article img {
-    float: right;
-    width: 150px;
-    height: auto;
-    margin: 0 0 10px 15px;
-}
-
-.hero {
-    position: relative;
 }
 
 .hero article {
@@ -70,6 +77,13 @@ nav, p, section, article {
     right: 20px;
     margin: 0;
     padding: 20px;
+}
+
+.hero article img {
+    float: right;
+    width: 150px;
+    height: auto;
+    margin: 0 0 10px 15px;
 }
 
 header {
@@ -113,7 +127,6 @@ nav {
 .history {
     display: flex;
     align-items: center;
-
     justify-content: space-between;
 }
 
@@ -125,28 +138,9 @@ footer {
     padding: 30px;
 }
 
-.socialmedia { 
+.socialmedia {
     display: flex;
     gap: 15px;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: medium;
-    color: cadetblue;
-}
-
-header,
-h1 {
-    color: cornflowerblue;
-    padding: 1px;
-    text-align: center;
 }
 
 form {
@@ -159,25 +153,3 @@ form {
     background-color: #eee;
     display: grid;
 }
-
-fieldset {
-    display: grid;
-    gap: .3rem;
-    margin: 1rem;
-    border: 1px solidrgb(0 0 0);
-    padding: 1rem;
-}
-
-legend {
-    padding: o.5rem;
-    color: brown;
-    font-size: 1.3rem;
-}
-
-input[type="checkbox"] {
-    width: 22px;
-    height: 22px;
-    vertical-align: bottom;
-}
-
-
