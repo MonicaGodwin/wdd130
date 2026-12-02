@@ -153,11 +153,16 @@ form {
     background-color: #eee;
     display: grid;
 }
-
 fieldset {
     display: grid;
     gap: 0.3rem;
     margin: 1rem;
     border: 1px solid rgb(0 0 0);
     padding: 1rem;
+}
+
+legend {
+    padding: 0.5rem;
+    color: brown;
+    font-size: 1.3rem;
 }
