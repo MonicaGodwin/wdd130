@@ -4,15 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Whitewater rafting is a type of recreation that involves navigating a non-motorized watercraft down free flowing rivers.">
+
+    <meta name="description" content="Contact Nile River Explore for rafting reservations, questions, and information about our exciting whitewater rafting adventures on the River Nile.">
+
     <meta name="author" content="Monica Godwin">
-    <title>Contact Us Nile River Explore</title>
+
+    <title>Contact Us | Nile River Explore</title>
+
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
+
     <header>
-        <img src="images/image.webp" alt="Rafting logo">
+        <img src="images/image.webp" alt="Nile River Explore logo">
+
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
@@ -20,62 +26,130 @@
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
+
     <main>
-       <h1>Nile River Explore Company</h1>
-       <p>Address: Plot 41 Wilson Road (or Wilson Avenue), Jinja, Uganda (with their riverside camp located in Bujagali, outside Jinja town)</p>
-       <p>Email: rafting@raftafrica.com</p>
-       <p>Phone / WhatsApp: +256 772 422 373 / +256 434 120 236</p>
 
-       <form>
-        <fieldset>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Enter name"><br>
+        <h1>Contact Nile River Explore</h1>
 
-            <label for="email">Email</label>
-            <input type="text" id="email" name="email" placeholder="Enter email address"><br>
-        </fieldset>
-        <fieldset>
-            <legend>Message Purpose</legend>
+        <!-- Company Contact Information -->
+        <section class="contact-info">
 
-            <input type="radio" id="general" name="Purpose">
-            <label for="general">General Inquiry</label><br>
+            <h2>Get in Touch With Us</h2>
 
-            <input type="radio" id="reservation" name="Purpose">
-            <label for="reservation">Reservation Questio</label><br>
+            <p>
+                We would love to hear from you!
+                Contact us for reservations, questions,
+                or more information about our rafting adventures.
+            </p>
 
-            <input type="radio" id="website" name="Purpose">
-            <label for="website">Website Suggestion</label>
-        </fieldset>
+            <p>
+                <strong>Address:</strong>
+                Plot 41 Wilson Road, Jinja, Uganda.
+            </p>
 
-        <fieldset>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="Type here"></textarea>
-            
-            <br><br>
-            
-            <input type="checkbox" id="subscribe" name="subscribe">
-            <label for="subscribe">
-                Please Subscribe me to the monthly newsletter
-            </label>         
-            <br><br>
-        </fieldset>
-        <button type="submit">Get in Touch!</button>
-       </form>
+            <p>
+                <strong>Email:</strong>
+                rafting@raftafrica.com
+            </p>
+
+            <p>
+                <strong>Phone / WhatsApp:</strong>
+                +256 772 422 373 / +256 434 120 236
+            </p>
+
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address:</label>
+
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Message Purpose</legend>
+
+                    <input type="radio" id="general" name="purpose" value="general" required>
+
+                    <label for="general">General Inquiry</label>
+
+                    <br>
+
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+
+                    <label for="reservation">Reservation Question</label>
+
+                    <br>
+
+                    <input type="radio" id="website" name="purpose" value="website">
+
+                    <label for="website">Website Suggestion</label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Your Message</legend>
+
+                    <label for="message">Message:</label>
+
+                    <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+
+                    <label for="subscribe">
+                        Please subscribe me to the monthly newsletter.
+                    </label>
+
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
     </main>
+
     <footer>
-        <p>&copy; 2026 River Nile Explore Monica Godwin</p>
+
+        <p>&copy; 2026 Nile River Explore | Monica Godwin</p>
+
         <nav class="socialmedia">
+
             <a href="https://facebook.com">
-                <img src="images/facebook.webp" alt="facebook">
+                <img src="images/facebook.webp" alt="Facebook">
             </a>
+
             <a href="https://whatsapp.com">
-                <img src="images/whatsapp.webp" alt="whatsapp">
+                <img src="images/whatsapp.webp" alt="WhatsApp">
             </a>
+
             <a href="https://linkedin.com">
-                <img src="images/linkedin.webp" alt="linkedin">
+                <img src="images/linkedin.webp" alt="LinkedIn">
             </a>
+
         </nav>
+
     </footer>
+
 </body>
 
 </html>
