@@ -99,19 +99,11 @@ header nav a:hover {
     text-decoration: underline;
 }
 
-/* =====================================
-   4. MAIN CONTENT
-===================================== */
-
 main {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
 }
-
-/* =====================================
-   5. ABOUT PAGE HERO
-===================================== */
 
 .hero {
     position: relative;
@@ -163,10 +155,6 @@ main {
     margin-bottom: 0;
 }
 
-/* =====================================
-   6. ABOUT PAGE HISTORY
-===================================== */
-
 .history {
     display: flex;
     flex-direction: row;
@@ -190,10 +178,6 @@ main {
     height: 230px;
     object-fit: cover;
 }
-
-/* =====================================
-   7. ABOUT PAGE ADVENTURE GALLERY
-===================================== */
 
 .adventure {
     padding: 35px 25px;
@@ -229,10 +213,6 @@ main {
     padding: 10px 0;
 }
 
-/* =====================================
-   8. HOME PAGE HERO
-===================================== */
-
 .home-hero {
     position: relative;
     width: 100%;
@@ -260,10 +240,6 @@ main {
     background-color: rgba(38, 69, 83, 0.8);
 }
 
-/* =====================================
-   9. HOME PAGE WELCOME SECTION
-===================================== */
-
 .welcome {
     text-align: center;
     padding: 40px 25px;
@@ -277,10 +253,6 @@ main {
     max-width: 750px;
     margin: 0 auto 20px;
 }
-
-/* =====================================
-   10. CALL TO ACTION BUTTON
-===================================== */
 
 .cta-button {
     display: inline-block;
@@ -300,9 +272,6 @@ main {
     color: white;
 }
 
-/* =====================================
-   11. HOME PAGE CSS GRID
-===================================== */
 
 .home-grid {
     display: grid;
@@ -335,9 +304,6 @@ main {
     line-height: 1.6;
 }
 
-/* =====================================
-   12. NEWSLETTER SECTION
-===================================== */
 
 .newsletter {
     text-align: center;
@@ -361,9 +327,6 @@ main {
     text-align: left;
 }
 
-/* =====================================
-   13. CONTACT PAGE
-===================================== */
 
 .contact-info {
     max-width: 800px;
@@ -388,9 +351,6 @@ main {
     margin-bottom: 20px;
 }
 
-/* =====================================
-   14. FORMS - GENERAL STYLING
-===================================== */
 
 form {
     width: 100%;
